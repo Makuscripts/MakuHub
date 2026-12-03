@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://gist.githubusercontent.com/Makuscripts/a3a8f1bea6b40f70ca3101ef7b3b4d0e/raw/235f938292435347f9044362bb86844264067930/gistfile1.txt"))()
